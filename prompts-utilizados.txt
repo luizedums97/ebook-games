@@ -1,0 +1,4 @@
+Prompt utilizado para gerar o ebook:
+"Escreva um ebook de 5 páginas sobre 'O Futuro dos Games: Tendências e Inovações'.
+Inclua: Introdução, tecnologias emergentes, mercado de games, impacto da inteligência artificial e conclusão.
+O tom deve ser profissional, informativo e envolvente."
